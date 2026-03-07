@@ -5,5 +5,5 @@ scrap/*.pkl
 # Ignore Jupyter checkpoints
 .ipynb_checkpoints/
 **/.ipynb_checkpoints/
-
+service.ipynb
 venv
